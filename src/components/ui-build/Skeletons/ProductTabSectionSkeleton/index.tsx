@@ -8,9 +8,7 @@ const ProductTabSectionSkeleton = () => {
         <TabsTrigger value="details" className="w-full">
           Product Details
         </TabsTrigger>
-        <TabsTrigger value="ratings-reviews" className="w-full">
-          Rating & Reviews
-        </TabsTrigger>
+        <TabsTrigger value="rating-reviews" className="w-full"></TabsTrigger>
       </TabsList>
 
       <TabsContent value="details">
@@ -59,7 +57,7 @@ const ProductTabSectionSkeleton = () => {
         </div>
       </TabsContent>
 
-      <TabsContent value="ratings-reviews">
+      <TabsContent value="rating-reviews">
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           <Skeleton className="mb-3 h-8 w-48 md:col-span-2 lg:col-span-3" />
 

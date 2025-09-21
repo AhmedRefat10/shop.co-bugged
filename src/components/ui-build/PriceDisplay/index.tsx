@@ -14,8 +14,6 @@ const PriceDisplay: React.FC<PriceDisplayProps> = ({
   className,
   mobile = false,
 }) => {
-  const discountedPrice = price - (price * discountPercentage) / 100;
-
   return (
     <div
       className={cn(
@@ -23,8 +21,6 @@ const PriceDisplay: React.FC<PriceDisplayProps> = ({
         className,
       )}
     >
-      <p>{formatCurrency(discountedPrice)}</p>
-      <p className="text-black/30 line-through">{formatCurrency(price)}</p>
       <p
         className={cn(
           "w-fit rounded-full bg-warn/10 px-3.5 py-1.5 text-sm font-medium text-warn",

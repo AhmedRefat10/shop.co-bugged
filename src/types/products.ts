@@ -12,7 +12,6 @@ export interface ProductMeta {
 }
 
 export interface ProductReview {
-  rating: number;
   comment: string;
   date: string;
   reviewerName: string;
@@ -24,9 +23,6 @@ export interface Product {
   title: string;
   description: string;
   category: string;
-  price: number;
-  discountPercentage: number;
-  rating: number;
   stock: number;
   tags: string[];
   brand: string;

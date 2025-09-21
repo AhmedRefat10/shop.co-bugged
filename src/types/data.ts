@@ -5,7 +5,6 @@ export type DimensionProps = {
 };
 
 export type ReviewProps = {
-  rating: number;
   comment: string;
   date: string;
   reviewerName: string;
@@ -24,9 +23,6 @@ export type ProductProps = {
   title: string;
   description: string;
   category: string;
-  price: number;
-  discountPercentage: number;
-  rating: number;
   stock: number;
   tags: string[];
   brand: string;

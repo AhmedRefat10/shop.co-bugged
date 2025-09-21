@@ -6,11 +6,9 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { StarRating } from "@/components";
 import { GreenCheckSVG } from "@/svgs";
 
 interface ReviewCardProps {
-  rating: number;
   comment: string;
   date: string;
   reviewerName: string;
@@ -18,7 +16,6 @@ interface ReviewCardProps {
 }
 
 const ReviewCard: React.FC<ReviewCardProps> = ({
-  rating,
   comment,
   date,
   reviewerName,
@@ -33,8 +30,6 @@ const ReviewCard: React.FC<ReviewCardProps> = ({
   return (
     <Card className="bottom-px rounded-[1.25rem] border-black/10">
       <CardHeader className="space-y-0 pb-4 pt-2">
-        <StarRating rating={rating} rate={false} />
-
         <CardTitle className="flex items-center justify-start gap-2">
           <span>{reviewerName}</span>
           <GreenCheckSVG />

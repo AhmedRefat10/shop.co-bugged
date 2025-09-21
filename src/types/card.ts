@@ -17,8 +17,5 @@ export type ProductCardProps = Omit<
   "description" | "content" | "footer"
 > & {
   id: number;
-  price: number;
-  discountPercentage: number;
   thumbnail: string;
-  rating: number;
 };

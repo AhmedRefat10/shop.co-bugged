@@ -7,14 +7,7 @@ const ShopDisplaySection = () => {
   const { products, isLoading, isError } = useProducts({
     limit: 8,
     skip: 8,
-    select: [
-      "id",
-      "title",
-      "price",
-      "discountPercentage",
-      "rating",
-      "thumbnail",
-    ],
+    select: ["id", "title", "thumbnail"],
     category: "groceries",
   });
 

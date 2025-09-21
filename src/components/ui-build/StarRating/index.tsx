@@ -51,7 +51,7 @@ const StarRating: React.FC<StarRatingProps> = ({
       {/* RATING */}
       {rate && (
         <p className="text-black/60">
-          <span className="text-black">{rating}</span>/5
+          <span className="text-black">{}</span>/5
         </p>
       )}
     </div>

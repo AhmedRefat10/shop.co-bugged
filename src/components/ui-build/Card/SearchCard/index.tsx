@@ -4,7 +4,7 @@ import { formatCurrency } from "@/utils";
 import type { Product } from "@/types/products";
 
 interface SearchCardProps {
-  product: Pick<Product, "id" | "title" | "price" | "thumbnail">;
+  product: Pick<Product, "id" | "title" | "thumbnail">;
   onClose?: () => void;
 }
 
@@ -25,7 +25,6 @@ const SearchCard = ({ product, onClose }: SearchCardProps) => {
       </figure>
       <div className="space-y-1">
         <h3 className="font-medium">{product.title}</h3>
-        <p className="text-black/60">{formatCurrency(product.price)}</p>
       </div>
     </Link>
   );
